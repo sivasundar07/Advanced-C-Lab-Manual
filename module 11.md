@@ -42,6 +42,7 @@ int main()
 ~~~
 
 Output:
+
 <img width="272" height="269" alt="725388922-c7c18d78-6c8d-46d4-8f7b-07fc15d4a6af" src="https://github.com/user-attachments/assets/4de68ca0-d60b-4e9f-bd43-3d25af341d10" />
 
 
